@@ -35,7 +35,7 @@
 | :--- | :--- | :--- |
 | **[buck-boost](https://github.com/Chenzhouhui/buck-boost)** | 开关电源 / C | 升降压（Buck-Boost）DC-DC 电源变换与控制工程 |
 | **[SerialStudio](https://github.com/Chenzhouhui/SerialStudio)** | 上位机工具 / Python | 面向嵌入式单片机开发的现代串口调试助手，支持深浅双主题、HEX/ASCII、CRC16-Modbus 自动校验、FireWater/JustFloat 实时波形示波器与快捷指令集 |
-| **[FPGA](https://github.com/Chenzhouhui/FPGA)** | 数字逻辑 / Verilog | FPGA 数字电路设计与逻辑验证项目 |
+| **[Code_work](https://github.com/Chenzhouhui/Code_work)** | C 语言 / 算法与笔记 | C 语言底层基础、算法练习与嵌入式代码实践仓库 |
 | **[87](https://github.com/Chenzhouhui/87)** | 数字电路 / VHDL | 基于 VHDL 的数字系统硬件描述与实现 |
 | **[ESP32](https://github.com/Chenzhouhui/ESP32)** | 嵌入式物联网 / ESP-IDF | ESP32 硬件外设与嵌入式应用工程 |
 | **[smart_home](https://github.com/Chenzhouhui/smart_home)** | 嵌入式系统 / C | 智能家居控制终端硬件与固件实现 |
